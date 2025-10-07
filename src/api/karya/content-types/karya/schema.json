@@ -1,0 +1,99 @@
+{
+  "kind": "collectionType",
+  "collectionName": "karya_karya",
+  "info": {
+    "singularName": "karya",
+    "pluralName": "karya-karya",
+    "displayName": "Karya"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Nama": {
+      "type": "string",
+      "required": true
+    },
+    "Pembuat": {
+      "type": "string",
+      "required": true
+    },
+    "TipePembuat": {
+      "type": "enumeration",
+      "required": true,
+      "enum": [
+        "Siswa",
+        "Guru"
+      ]
+    },
+    "TipeKarya": {
+      "type": "enumeration",
+      "required": true,
+      "enum": [
+        "Buku",
+        "Karya Tulis",
+        "Karya Digital",
+        "Lain-lain"
+      ]
+    },
+    "CoverKarya": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "KaryaDigital": {
+      "type": "media",
+      "multiple": true,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "Foto": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "GambarBackdrop": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "TanggalPembuatan": {
+      "type": "date"
+    },
+    "DeskripsiSingkat": {
+      "type": "text",
+      "maxLength": 300
+    },
+    "DeskripsiLengkap": {
+      "type": "richtext"
+    },
+    "testimonis": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::testimoni.testimoni",
+      "mappedBy": "karya"
+    }
+  }
+}

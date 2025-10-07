@@ -1,0 +1,22 @@
+{
+  "kind": "singleType",
+  "collectionName": "karya_about_pages",
+  "info": {
+    "singularName": "karya-about-page",
+    "pluralName": "karya-about-pages",
+    "displayName": "Karya-AboutPage"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Judul": {
+      "type": "string",
+      "default": "Tentang Karya-karya SMP IT Insan Taqwa"
+    },
+    "Konten": {
+      "type": "blocks"
+    }
+  }
+}

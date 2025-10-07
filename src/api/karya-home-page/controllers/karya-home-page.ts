@@ -1,0 +1,7 @@
+/**
+ * karya-home-page controller
+ */
+
+import { factories } from '@strapi/strapi'
+
+export default factories.createCoreController('api::karya-home-page.karya-home-page');

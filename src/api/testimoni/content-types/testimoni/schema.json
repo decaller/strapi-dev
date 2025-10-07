@@ -1,0 +1,30 @@
+{
+  "kind": "collectionType",
+  "collectionName": "testimoni_testimoni",
+  "info": {
+    "singularName": "testimoni",
+    "pluralName": "testimoni-testimoni",
+    "displayName": "Testimoni"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "karya": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::karya.karya",
+      "inversedBy": "testimonis"
+    },
+    "NamaPemberiTestimoni": {
+      "type": "string"
+    },
+    "PosisiPemberiTestimoni": {
+      "type": "string"
+    },
+    "KalimatTestimoni": {
+      "type": "text"
+    }
+  }
+}

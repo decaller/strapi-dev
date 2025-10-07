@@ -1,0 +1,31 @@
+{
+  "kind": "singleType",
+  "collectionName": "karya_navs",
+  "info": {
+    "singularName": "karya-nav",
+    "pluralName": "karya-navs",
+    "displayName": "Karya-Nav"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "JudulWebsite": {
+      "type": "string",
+      "default": "Karya-karya SMP IT Insan Taqwa"
+    },
+    "JudulKarya": {
+      "type": "string",
+      "default": "Karya-karya"
+    },
+    "JudulTestimoni": {
+      "type": "string",
+      "default": "Testimoni"
+    },
+    "JudulAbout": {
+      "type": "string",
+      "default": "Tentang"
+    }
+  }
+}

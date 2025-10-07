@@ -1,0 +1,21 @@
+{
+  "kind": "singleType",
+  "collectionName": "karya_home_pages",
+  "info": {
+    "singularName": "karya-home-page",
+    "pluralName": "karya-home-pages",
+    "displayName": "Karya-HomePage"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "KalimatHero": {
+      "type": "string"
+    },
+    "DeskripsiHero": {
+      "type": "text"
+    }
+  }
+}
