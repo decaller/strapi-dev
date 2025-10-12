@@ -445,9 +445,9 @@ export interface ApiKaryaAboutPageKaryaAboutPage
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
+    Isi: Schema.Attribute.RichText;
     Judul: Schema.Attribute.String &
       Schema.Attribute.DefaultTo<'Tentang Karya-karya SMP IT Insan Taqwa'>;
-    Konten: Schema.Attribute.Blocks;
     locale: Schema.Attribute.String & Schema.Attribute.Private;
     localizations: Schema.Attribute.Relation<
       'oneToMany',

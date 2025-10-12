@@ -15,8 +15,8 @@
       "type": "string",
       "default": "Tentang Karya-karya SMP IT Insan Taqwa"
     },
-    "Konten": {
-      "type": "blocks"
+    "Isi": {
+      "type": "richtext"
     }
   }
 }

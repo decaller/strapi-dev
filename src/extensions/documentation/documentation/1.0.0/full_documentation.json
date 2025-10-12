@@ -14,7 +14,7 @@
       "name": "Apache 2.0",
       "url": "https://www.apache.org/licenses/LICENSE-2.0.html"
     },
-    "x-generation-date": "2025-10-12T13:03:38.835Z"
+    "x-generation-date": "2025-10-12T13:45:02.161Z"
   },
   "x-strapi-config": {
     "plugins": [
@@ -5460,7 +5460,9 @@
               "Judul": {
                 "type": "string"
               },
-              "Konten": {},
+              "Isi": {
+                "type": "string"
+              },
               "locale": {
                 "type": "string"
               },
@@ -5529,7 +5531,9 @@
           "Judul": {
             "type": "string"
           },
-          "Konten": {},
+          "Isi": {
+            "type": "string"
+          },
           "createdAt": {
             "type": "string",
             "format": "date-time"
@@ -5833,7 +5837,9 @@
                 "Judul": {
                   "type": "string"
                 },
-                "Konten": {},
+                "Isi": {
+                  "type": "string"
+                },
                 "createdAt": {
                   "type": "string",
                   "format": "date-time"
