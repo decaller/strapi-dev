@@ -14,7 +14,7 @@
       "name": "Apache 2.0",
       "url": "https://www.apache.org/licenses/LICENSE-2.0.html"
     },
-    "x-generation-date": "2025-10-12T13:45:02.161Z"
+    "x-generation-date": "2025-10-13T03:59:22.317Z"
   },
   "x-strapi-config": {
     "plugins": [
@@ -3480,6 +3480,7 @@
           "data": {
             "required": [
               "Nama",
+              "slug",
               "Pembuat",
               "TipePembuat",
               "TipeKarya",
@@ -3489,6 +3490,9 @@
             "type": "object",
             "properties": {
               "Nama": {
+                "type": "string"
+              },
+              "slug": {
                 "type": "string"
               },
               "Pembuat": {
@@ -3644,6 +3648,7 @@
         "type": "object",
         "required": [
           "Nama",
+          "slug",
           "Pembuat",
           "TipePembuat",
           "TipeKarya",
@@ -3658,6 +3663,9 @@
             "type": "string"
           },
           "Nama": {
+            "type": "string"
+          },
+          "slug": {
             "type": "string"
           },
           "Pembuat": {
@@ -4701,6 +4709,9 @@
                       "type": "string"
                     },
                     "Nama": {
+                      "type": "string"
+                    },
+                    "slug": {
                       "type": "string"
                     },
                     "Pembuat": {
@@ -6947,6 +6958,9 @@
                 "type": "string"
               },
               "Nama": {
+                "type": "string"
+              },
+              "slug": {
                 "type": "string"
               },
               "Pembuat": {

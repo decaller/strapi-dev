@@ -565,6 +565,9 @@ export interface ApiKaryaKarya extends Struct.CollectionTypeSchema {
     Nama: Schema.Attribute.String & Schema.Attribute.Required;
     Pembuat: Schema.Attribute.String & Schema.Attribute.Required;
     publishedAt: Schema.Attribute.DateTime;
+    slug: Schema.Attribute.String &
+      Schema.Attribute.Required &
+      Schema.Attribute.Unique;
     TanggalPembuatan: Schema.Attribute.Date;
     testimonis: Schema.Attribute.Relation<
       'oneToMany',
