@@ -26,6 +26,16 @@
     "JudulAbout": {
       "type": "string",
       "default": "Tentang"
+    },
+    "LogoWebsite": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
     }
   }
 }

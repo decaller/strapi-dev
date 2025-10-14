@@ -517,6 +517,9 @@ export interface ApiKaryaNavKaryaNav extends Struct.SingleTypeSchema {
       'api::karya-nav.karya-nav'
     > &
       Schema.Attribute.Private;
+    LogoWebsite: Schema.Attribute.Media<
+      'images' | 'files' | 'videos' | 'audios'
+    >;
     publishedAt: Schema.Attribute.DateTime;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
